@@ -8,6 +8,7 @@ public class MainMenuManager : MonoBehaviour
     public GameObject mainMenuPanel;
     public GameObject optionsPanel;
     public GameObject controlsPanel;
+    public GameObject levelSelectPanel;
 
     [Header("Audio")]
     public Slider volumeSlider;
@@ -17,6 +18,7 @@ public class MainMenuManager : MonoBehaviour
         mainMenuPanel.SetActive(true);
         optionsPanel.SetActive(false);
         controlsPanel.SetActive(false);
+        levelSelectPanel.SetActive(false);
 
         // Load saved volume
         float savedVolume = PlayerPrefs.GetFloat("Volume", 1f);
@@ -35,6 +37,16 @@ public class MainMenuManager : MonoBehaviour
         SceneManager.LoadScene("Level1");// Load scene of game (Current Scene of game is TestGameScene)
     }
 
+    public void Level2()
+    {
+        SceneManager.LoadScene("Level2");// Load scene of game Level 2
+    }
+
+    public void Level3()
+    {
+        SceneManager.LoadScene("Level3");// Load scene of game Level 3
+    }
+
     // Open options
     public void OpenOptions()
     {
@@ -48,6 +60,7 @@ public class MainMenuManager : MonoBehaviour
         optionsPanel.SetActive(false);
         mainMenuPanel.SetActive(true);
         controlsPanel.SetActive(false);
+        levelSelectPanel.SetActive(false);
     }
 
     //Go to the controls screen
@@ -55,6 +68,12 @@ public class MainMenuManager : MonoBehaviour
     {
         mainMenuPanel.SetActive(false);
         controlsPanel.SetActive(true);
+    }
+
+    public void ViewLevels()
+    {
+        mainMenuPanel.SetActive(false);
+        levelSelectPanel.SetActive(true);
     }
 
     // Adjust volume
