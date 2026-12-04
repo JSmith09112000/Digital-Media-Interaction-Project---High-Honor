@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class EnemyUnitManager : MonoBehaviour
 {
@@ -32,6 +33,11 @@ public class EnemyUnitManager : MonoBehaviour
         }
 
         enemies.RemoveAll(item => item == null);
+
+        if(enemies.Count() == 0)
+        {
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        }
     }
 
     private IEnumerator performEnemyTurn()

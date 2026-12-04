@@ -65,6 +65,15 @@ public class MainMenuManager : MonoBehaviour
         PlayerPrefs.SetFloat("Volume", volume);
     }
 
+    // Here because the win screen repurposes this script as a placeholder script
+    public void ReturnToMainMenu()
+    {
+        // Prevent the next scene from being paused
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene("MainMenu");
+    }
+
     // Quit the game
     public void QuitGame()
     {

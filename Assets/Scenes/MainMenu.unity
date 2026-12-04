@@ -2795,7 +2795,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "-You can click on a unit to view it's stats.\n-After clicking on a friendly unit you can move it a number of tiles equal to its movement by clicking a tile within that range.\n-Moving near an enemy unit will have the two engage in combat automatically, dealing out blows each turn.\n-Hitting K will end your turn\n "
+  m_text: "-You can hover over a unit to view it's stats.\n-Click a unit to select them.\n- After selecting a friendly unit you can move it a number of tiles equal to its movement by clicking a tile within that range.\n-To attack select a friendly unit then right click on an enemy unit in range. (By default most units only have a rnage of one tile)\n-Hitting K will end your turn\n "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
