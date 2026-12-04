@@ -7,6 +7,7 @@ public class MainMenuManager : MonoBehaviour
     [Header("Menu Panels")]
     public GameObject mainMenuPanel;
     public GameObject optionsPanel;
+    public GameObject controlsPanel;
 
     [Header("Audio")]
     public Slider volumeSlider;
@@ -15,6 +16,7 @@ public class MainMenuManager : MonoBehaviour
     {
         mainMenuPanel.SetActive(true);
         optionsPanel.SetActive(false);
+        controlsPanel.SetActive(false);
 
         // Load saved volume
         float savedVolume = PlayerPrefs.GetFloat("Volume", 1f);
@@ -45,6 +47,14 @@ public class MainMenuManager : MonoBehaviour
     {
         optionsPanel.SetActive(false);
         mainMenuPanel.SetActive(true);
+        controlsPanel.SetActive(false);
+    }
+
+    //Go to the controls screen
+    public void ViewControls()
+    {
+        mainMenuPanel.SetActive(false);
+        controlsPanel.SetActive(true);
     }
 
     // Adjust volume
