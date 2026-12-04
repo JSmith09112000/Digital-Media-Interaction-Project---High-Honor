@@ -107083,14 +107083,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab2598fc228122b4d9bf18db4a92a927, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Stats
-  hp: 100
-  strength: 15
-  dexterity: 10
-  agility: 6
-  defence: 15
+  hp: 105
+  strength: 16
+  dexterity: 11
+  agility: 7
+  defence: 16
   movement: 5
   minRange: 1
-  maxRange: 5
+  maxRange: 1
 --- !u!114 &1904143390
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -106946,7 +106946,7 @@ MonoBehaviour:
   defence: 15
   movement: 5
   minRange: 1
-  maxRange: 5
+  maxRange: 1
 --- !u!114 &1904143390
 MonoBehaviour:
   m_ObjectHideFlags: 0
