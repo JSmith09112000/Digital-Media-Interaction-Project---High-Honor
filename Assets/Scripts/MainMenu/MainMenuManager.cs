@@ -32,7 +32,7 @@ public class MainMenuManager : MonoBehaviour
     // Start the game
     public void StartGame()
     {
-        SceneManager.LoadScene("TestGameScene");// Load scene of game (Current Scene of game is TestGameScene)
+        SceneManager.LoadScene("Level1");// Load scene of game (Current Scene of game is TestGameScene)
     }
 
     // Open options
